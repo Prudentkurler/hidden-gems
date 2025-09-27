@@ -1,0 +1,336 @@
+{
+  "kpis": {
+    "registered_players": 2847,
+    "active_scouts": 156,
+    "trials_posted": 89,
+    "players_signed": 23,
+    "avg_player_age": 19.2,
+    "most_common_position": "Midfielder"
+  },
+  "regionalData": [
+    { "region": "Greater Accra", "player_count": 892, "scout_count": 45, "trial_count": 28 },
+    { "region": "Ashanti", "player_count": 674, "scout_count": 38, "trial_count": 22 },
+    { "region": "Western", "player_count": 423, "scout_count": 25, "trial_count": 15 },
+    { "region": "Northern", "player_count": 356, "scout_count": 18, "trial_count": 12 },
+    { "region": "Eastern", "player_count": 298, "scout_count": 16, "trial_count": 8 },
+    { "region": "Central", "player_count": 204, "scout_count": 14, "trial_count": 4 }
+  ],
+  "players": [
+    {
+      "id": "pl_001",
+      "name": "Kwame Mensah",
+      "age": 18,
+      "position": "Winger",
+      "region": "Ashanti",
+      "club": "Kumasi Rovers",
+      "height_cm": 175,
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+      "bio": "Fast-paced winger with excellent dribbling skills and crossing ability. Dreams of playing professional football in Europe.",
+      "videos": [
+        {
+          "id": "v1",
+          "title": "Best plays vs Tema United",
+          "url": "https://cdn.example.com/v1.m3u8",
+          "thumbnail": "https://images.unsplash.com/photo-1579952363873-27d3bfad9c0d?w=400&h=225&fit=crop",
+          "duration": 71,
+          "captions": ["caption_en.vtt"],
+          "upload_status": "ready",
+          "created_at": "2024-01-15T10:30:00Z"
+        },
+        {
+          "id": "v2",
+          "title": "Training highlights",
+          "url": "https://cdn.example.com/v2.m3u8",
+          "thumbnail": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=400&h=225&fit=crop",
+          "duration": 45,
+          "captions": [],
+          "upload_status": "ready",
+          "created_at": "2024-01-20T14:15:00Z"
+        }
+      ],
+      "endorsements": [
+        {
+          "id": "e1",
+          "by": "Coach Ama Osei",
+          "role": "Head Coach",
+          "text": "Explosive acceleration and great crossing ability. One of the most promising wingers I've coached.",
+          "verified": true,
+          "created_at": "2024-01-18T09:00:00Z"
+        }
+      ],
+      "stats": {
+        "goals": 8,
+        "assists": 12,
+        "appearances": 15,
+        "yellow_cards": 2,
+        "minutes_played": 1200
+      },
+      "verified": true,
+      "contact": {
+        "phone": "+233 24 123 4567",
+        "email": "kwame.mensah@email.com"
+      },
+      "created_at": "2024-01-10T08:00:00Z",
+      "updated_at": "2024-01-20T14:15:00Z"
+    },
+    {
+      "id": "pl_002",
+      "name": "Akosua Danso",
+      "age": 17,
+      "position": "Midfielder",
+      "region": "Greater Accra",
+      "club": "Accra Ladies FC",
+      "height_cm": 165,
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b194?w=150&h=150&fit=crop&crop=face",
+      "bio": "Creative midfielder with exceptional vision and passing accuracy. Captain of her club team.",
+      "videos": [
+        {
+          "id": "v3",
+          "title": "Passing masterclass",
+          "url": "https://cdn.example.com/v3.m3u8",
+          "thumbnail": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=400&h=225&fit=crop",
+          "duration": 89,
+          "captions": ["caption_en.vtt"],
+          "upload_status": "ready",
+          "created_at": "2024-01-12T16:45:00Z"
+        }
+      ],
+      "endorsements": [
+        {
+          "id": "e2",
+          "by": "Sarah Okyere",
+          "role": "Former National Team Captain",
+          "text": "Akosua has incredible vision and leadership qualities. She reminds me of myself at that age.",
+          "verified": true,
+          "created_at": "2024-01-14T11:30:00Z"
+        }
+      ],
+      "stats": {
+        "goals": 5,
+        "assists": 18,
+        "appearances": 20,
+        "yellow_cards": 1,
+        "minutes_played": 1650
+      },
+      "verified": true,
+      "contact": {
+        "email": "akosua.danso@email.com"
+      },
+      "created_at": "2024-01-08T10:15:00Z",
+      "updated_at": "2024-01-14T11:30:00Z"
+    },
+    {
+      "id": "pl_003",
+      "name": "Kofi Asante",
+      "age": 19,
+      "position": "Striker",
+      "region": "Western",
+      "club": "Takoradi FC",
+      "height_cm": 182,
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+      "bio": "Clinical striker with a powerful shot and great positioning in the box. Top scorer in regional league.",
+      "videos": [
+        {
+          "id": "v4",
+          "title": "Goal compilation",
+          "url": "https://cdn.example.com/v4.m3u8",
+          "thumbnail": "https://images.unsplash.com/photo-1511886929837-354d827aae26?w=400&h=225&fit=crop",
+          "duration": 156,
+          "captions": [],
+          "upload_status": "ready",
+          "created_at": "2024-01-22T13:20:00Z"
+        }
+      ],
+      "endorsements": [
+        {
+          "id": "e3",
+          "by": "Emmanuel Boateng",
+          "role": "Scout",
+          "text": "Kofi has natural finishing ability and great movement in the box. Definitely one to watch.",
+          "verified": true,
+          "created_at": "2024-01-25T15:45:00Z"
+        }
+      ],
+      "stats": {
+        "goals": 24,
+        "assists": 6,
+        "appearances": 18,
+        "yellow_cards": 3,
+        "minutes_played": 1580
+      },
+      "verified": false,
+      "contact": {
+        "phone": "+233 20 987 6543",
+        "email": "kofi.asante@email.com"
+      },
+      "created_at": "2024-01-20T09:30:00Z",
+      "updated_at": "2024-01-25T15:45:00Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_001",
+      "thread_id": "thread_001",
+      "sender_id": "scout_001",
+      "sender_name": "John Appiah",
+      "content": "Hi Kwame, I'm impressed by your highlights against Tema United. Would you be interested in a trial with Liberty Professionals?",
+      "created_at": "2024-01-26T10:15:00Z",
+      "read": false
+    },
+    {
+      "id": "msg_002",
+      "thread_id": "thread_001",
+      "sender_id": "pl_001",
+      "sender_name": "Kwame Mensah",
+      "content": "Thank you for your interest! Yes, I would be very excited about this opportunity. When would the trial be?",
+      "created_at": "2024-01-26T10:45:00Z",
+      "read": true
+    }
+  ],
+  "messageThreads": [
+    {
+      "id": "thread_001",
+      "participants": [
+        {
+          "id": "scout_001",
+          "name": "John Appiah",
+          "email": "john.appiah@libertyfc.com",
+          "role": "scout",
+          "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150&h=150&fit=crop&crop=face",
+          "verified": true,
+          "created_at": "2023-12-01T00:00:00Z",
+          "settings": {
+            "notifications": { "email": true, "push": true, "marketing": false },
+            "privacy": { "profile_visible": true, "contact_visible": true },
+            "language": "en"
+          }
+        },
+        {
+          "id": "pl_001",
+          "name": "Kwame Mensah",
+          "email": "kwame.mensah@email.com",
+          "role": "player",
+          "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+          "verified": true,
+          "created_at": "2024-01-10T08:00:00Z",
+          "settings": {
+            "notifications": { "email": true, "push": true, "marketing": true },
+            "privacy": { "profile_visible": true, "contact_visible": true },
+            "language": "en"
+          }
+        }
+      ],
+      "last_message": {
+        "id": "msg_002",
+        "thread_id": "thread_001",
+        "sender_id": "pl_001",
+        "sender_name": "Kwame Mensah",
+        "content": "Thank you for your interest! Yes, I would be very excited about this opportunity. When would the trial be?",
+        "created_at": "2024-01-26T10:45:00Z",
+        "read": true
+      },
+      "unread_count": 1,
+      "created_at": "2024-01-26T10:15:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_001",
+      "user_id": "pl_001",
+      "type": "message",
+      "title": "New message from John Appiah",
+      "message": "You have received a new message about a trial opportunity",
+      "read": false,
+      "action_url": "/messages/thread_001",
+      "created_at": "2024-01-26T10:15:00Z"
+    },
+    {
+      "id": "notif_002",
+      "user_id": "pl_001",
+      "type": "verification",
+      "title": "Profile verified!",
+      "message": "Your player profile has been successfully verified by our team",
+      "read": true,
+      "created_at": "2024-01-18T12:00:00Z"
+    },
+    {
+      "id": "notif_003",
+      "user_id": "pl_002",
+      "type": "invite",
+      "title": "Trial invitation",
+      "message": "You've been invited to attend a trial with Hasaacas Ladies FC",
+      "read": false,
+      "action_url": "/dashboard/invitations",
+      "created_at": "2024-01-25T14:30:00Z"
+    }
+  ],
+  "moderationQueue": [
+    {
+      "id": "mod_001",
+      "type": "video",
+      "item_id": "v5",
+      "reported_by": "user_123",
+      "reason": "Inappropriate content in video",
+      "status": "pending",
+      "created_at": "2024-01-27T09:15:00Z"
+    },
+    {
+      "id": "mod_002",
+      "type": "player",
+      "item_id": "pl_004",
+      "reported_by": "scout_002",
+      "reason": "Fake credentials",
+      "status": "pending",
+      "created_at": "2024-01-26T16:20:00Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "audit_001",
+      "user_id": "admin_001",
+      "action": "verify_player",
+      "resource_type": "player",
+      "resource_id": "pl_001",
+      "details": {
+        "previous_status": "unverified",
+        "new_status": "verified",
+        "reason": "Documents checked and validated"
+      },
+      "created_at": "2024-01-18T12:00:00Z"
+    },
+    {
+      "id": "audit_002",
+      "user_id": "mod_001",
+      "action": "approve_video",
+      "resource_type": "video",
+      "resource_id": "v1",
+      "details": {
+        "moderation_status": "approved",
+        "notes": "Content appropriate, good quality"
+      },
+      "created_at": "2024-01-15T11:15:00Z"
+    }
+  ],
+  "billingInvoices": [
+    {
+      "id": "inv_001",
+      "user_id": "club_001",
+      "amount": 299,
+      "currency": "USD",
+      "status": "paid",
+      "plan": "Club Pro Monthly",
+      "created_at": "2024-01-01T00:00:00Z",
+      "due_date": "2024-01-31T23:59:59Z"
+    },
+    {
+      "id": "inv_002",
+      "user_id": "sponsor_001",
+      "amount": 599,
+      "currency": "USD",
+      "status": "pending",
+      "plan": "Sponsor Premium Monthly",
+      "created_at": "2024-01-01T00:00:00Z",
+      "due_date": "2024-01-31T23:59:59Z"
+    }
+  ]
+}
